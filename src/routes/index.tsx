@@ -18,7 +18,7 @@ export const Route = createFileRoute("/")({
 const services = [
   { n: "01", title: "Tatuagens autorais", desc: "Projetos exclusivos criados a partir da sua história, referências e personalidade.", tag: "ARTE SOB MEDIDA", image: "photo-1565058379802-bbe93b2f703a" },
   { n: "02", title: "Fine line", desc: "Traços delicados, precisão nos detalhes e desenhos que dizem muito com pouco.", tag: "PRECISÃO", image: "photo-1611501275019-9b5cda994e8d" },
-  { n: "03", title: "Blackwork", desc: "Contraste, preenchimento e composição marcante em preto profundo.", tag: "CONTRASTE", image: "photo-1590246814883-57c511e4e5a3" },
+  { n: "03", title: "Blackwork", desc: "Contraste, preenchimento e composição marcante em preto profundo.", tag: "CONTRASTE", image: "photo-1565058379802-bbe93b2f703a" },
   { n: "04", title: "Realismo", desc: "Texturas e profundidade em composições cheias de expressão.", tag: "HIPERDETALHE", image: "photo-1619451334792-150fd785ee74" },
   { n: "05", title: "Piercings", desc: "Estilo e atitude com orientação cuidadosa e atenção à segurança.", tag: "PERSONALIDADE", image: "photo-1612198188060-c7c2a3b66eae" },
 ];
