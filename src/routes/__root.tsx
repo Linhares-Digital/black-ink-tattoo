@@ -81,11 +81,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Yuri Pacheco — Apresentação" },
+      {
+        name: "description",
+        content:
+          "Página de apresentação de Yuri Pacheco: quem sou, o que faço e como falar comigo.",
+      },
+      { name: "author", content: "Yuri Pacheco" },
+      { property: "og:title", content: "Yuri Pacheco" },
+      {
+        property: "og:description",
+        content: "Quem sou, o que faço e como falar comigo.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
