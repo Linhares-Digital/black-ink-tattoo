@@ -27,7 +27,7 @@ const works = [
   { title: "Black composition", style: "BLACKWORK", image: "photo-1565058379802-bbe93b2f703a" },
   { title: "Fine details", style: "FINE LINE", image: "photo-1611501275019-9b5cda994e8d" },
   { title: "Dark realism", style: "REALISMO", image: "photo-1619451334792-150fd785ee74" },
-  { title: "Ink culture", style: "AUTORAL", image: "photo-1590246814883-57c511e4e5a3" },
+  { title: "Ink culture", style: "AUTORAL", image: "photo-1565058379802-bbe93b2f703a" },
   { title: "Line & form", style: "FINE LINE", image: "photo-1598371839696-5c5bb00bdc28" },
   { title: "Personal marks", style: "AUTORAL", image: "photo-1612198188060-c7c2a3b66eae" },
 ];
